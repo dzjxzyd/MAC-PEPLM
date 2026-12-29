@@ -1,0 +1,4 @@
+step 35771 /workspace/mac_peplm_vm/runs/vm1/stage1/model.pt
+permeability_pampa_random    probe R2 0.450 | Morgan+RDKit ridge 0.526 | difference -0.075 [-0.137, -0.016]
+permeability_pampa_scaffold  probe R2 0.174 | Morgan+RDKit ridge 0.423 | difference -0.249 [-0.304, -0.193]
+16 s, peak 1.5 GB

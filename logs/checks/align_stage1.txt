@@ -1,0 +1,9 @@
+plain: |mean|^2 / E|v|^2 = 0.0013; participation ratio 434.6 of 768; top-5 variance share [0.006, 0.006, 0.006, 0.006, 0.005]
+largest coordinates of the mean vector: [(205, 0.011), (684, 0.011), (726, 0.01), (659, 0.01), (511, 0.009)]
+motif         raw 0.9957 | centred on plain mean 0.996 | each view centred 0.996 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000
+train view B  raw 0.9976 | centred on plain mean 0.998 | each view centred 0.998 (random pairs -0.001) | same residue found within sequence 1.000, same amino acid 1.000
+all, 0.15     raw 0.9984 | centred on plain mean 0.998 | each view centred 0.999 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000
+all, 0.3      raw 0.9984 | centred on plain mean 0.998 | each view centred 0.999 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000
+all, 0.5      raw 0.9984 | centred on plain mean 0.998 | each view centred 0.999 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000
+all, 0.8      raw 0.9984 | centred on plain mean 0.998 | each view centred 0.998 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000
+atom          raw 0.9987 | centred on plain mean 0.998 | each view centred 0.999 (random pairs -0.000) | same residue found within sequence 1.000, same amino acid 1.000

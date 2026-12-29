@@ -1,0 +1,31 @@
+..................                                                       [100%]
+18 passed in 0.99s
+ 
+{
+  "gate": "m2",
+  "passed": true,
+  "checks": {
+    "tokenizer tests (incl. 30-mer <= 50 tokens)": {
+      "value": "18 passed in 0.99s",
+      "required": "all pass",
+      "passed": true
+    },
+    "vocabulary size": {
+      "value": 512,
+      "required": "= 512",
+      "passed": true
+    },
+    "encodings with an unknown token": {
+      "value": 0,
+      "required": "= 0",
+      "passed": true
+    },
+    "decoded molecules that differ": {
+      "value": 0,
+      "required": "= 0",
+      "passed": true
+    }
+  },
+  "molecules": 81797,
+  "encodings": 8179700
+}

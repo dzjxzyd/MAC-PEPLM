@@ -1,0 +1,34 @@
+PpI                              rows  44148  in pretraining  29.7%  positives 28%, negatives 30%  {'natural': 13099}
+PpI_ba                           rows   1433  in pretraining  24.9%    {'natural': 357}
+ace_inhibitory                   rows   3537  in pretraining   5.0%  positives 3%, negatives 7%  {'natural': 177}
+allergen                         rows   2538  in pretraining   8.6%  positives 3%, negatives 14%  {'natural': 218}
+antiaging                        rows    548  in pretraining   7.1%  positives 2%, negatives 12%  {'natural': 39}
+antibacterial                    rows  28591  in pretraining  32.0%  positives 41%, negatives 23%  {'natural': 9141}
+anticancer                       rows  12013  in pretraining  26.7%  positives 32%, negatives 21%  {'natural': 3204}
+antidiabetic                     rows   3028  in pretraining   7.6%  positives 4%, negatives 12%  {'natural': 231}
+antifungal                       rows  12887  in pretraining  31.4%  positives 40%, negatives 23%  {'natural': 4049}
+antiinflamatory                  rows   7665  in pretraining  12.9%  positives 1%, negatives 25%  {'natural': 990}
+antimicrobial                    rows  52941  in pretraining  22.8%  positives 23%, negatives 23%  {'natural': 12073}
+antimicrobial_E_coli_mic         rows   3204  in pretraining  79.4%    {'natural': 2543}
+antimicrobial_P_aeruginosa_mic   rows   1490  in pretraining  78.1%    {'natural': 1164}
+antimicrobial_S_aureus_mic       rows   2822  in pretraining  77.3%    {'natural': 2182}
+antioxidant                      rows   2228  in pretraining   6.1%  positives 5%, negatives 7%  {'natural': 136}
+antiparasitic                    rows   6755  in pretraining  29.8%  positives 37%, negatives 23%  {'natural': 2016}
+antiviral                        rows   7785  in pretraining  23.3%  positives 26%, negatives 20%  {'natural': 1816}
+bbp                              rows    665  in pretraining   9.5%  positives 6%, negatives 13%  {'natural': 63}
+cpp                              rows   2296  in pretraining  13.2%  positives 6%, negatives 21%  {'natural': 302}
+dppiv_inhibitors                 rows   1268  in pretraining   6.9%  positives 3%, negatives 10%  {'natural': 87}
+hemolytic                        rows   4306  in pretraining  39.7%  positives 49%, negatives 31%  {'natural': 1708}
+hemolytic_hc50                   rows   1926  in pretraining  38.9%    {'natural': 749}
+nc-PpI_ba                        rows    277  in pretraining  19.9%    {'natural': 1, 'real': 54}
+nc-antibacterial                 rows   1644  in pretraining  38.4%  positives 75%, negatives 0%  {'real': 631}
+nc-antifungal                    rows    403  in pretraining  36.2%  positives 71%, negatives 0%  {'real': 146}
+nc-antimicrobial                 rows   2453  in pretraining  39.1%  positives 76%, negatives 0%  {'natural': 2, 'real': 958}
+nc-cpp_pampa                     rows   6970  in pretraining  72.0%    {'real': 5021}
+nc-hemolytic                     rows   3904  in pretraining  34.4%  positives 67%, negatives 0%  {'natural': 2, 'real': 1343}
+neuropeptide                     rows   8687  in pretraining  10.2%  positives 6%, negatives 15%  {'natural': 885}
+neurotoxin                       rows   3159  in pretraining  40.4%  positives 55%, negatives 25%  {'natural': 1275}
+nonfouling                       rows   7200  in pretraining   2.0%  positives 0%, negatives 4%  {'natural': 141}
+quorum_sensing                   rows    490  in pretraining  11.0%  positives 4%, negatives 18%  {'natural': 54}
+toxicity                         rows   4056  in pretraining  40.5%  positives 56%, negatives 24%  {'natural': 1643}
+ttca                             rows   1182  in pretraining  10.7%  positives 6%, negatives 15%  {'natural': 127}

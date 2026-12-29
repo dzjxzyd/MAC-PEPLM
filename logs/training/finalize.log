@@ -1,0 +1,83 @@
+# MAC-PepLM `vm1`
+
+Downstream runs finished: 78/78.
+
+## Gates
+
+**m1: passed**
+
+- ok | unit tests, 8 hard topologies: 16 passed in 0.42s (required all pass)
+- ok | CycPeptMPDB split rate %: 100.0 (required >= 98)
+- ok | stereo-exact round trip of split molecules %: 100.0 (required = 100.00)
+
+**m2: passed**
+
+- ok | tokenizer tests (incl. 30-mer <= 50 tokens): 18 passed in 0.99s (required all pass)
+- ok | vocabulary size: 512 (required = 512)
+- ok | encodings with an unknown token: 0 (required = 0)
+- ok | decoded molecules that differ: 0 (required = 0)
+
+**m3: passed**
+
+- ok | RoPE invariance (< 1e-6) and grammar tests: 9 passed in 8.03s (required all pass)
+- ok | flash vs padded attention, max relative gap: 0.0006509384838864207 (required < 0.05 (bf16))
+- ok | compiled vs eager gradients, max relative gap: 0.0034010738600045443 (required < 0.02 (bf16))
+- ok | finite loss and gradients, 60 steps: True (required true)
+- ok | loss falls on repeated batches: 16.03 -> 6.25 (required lower)
+- ok | peak memory / GPU memory: 0.5609518697436031 (required < 0.92)
+
+**m4: NOT passed, waived by the project owner**
+
+- waived_by_project_owner: 2026-12-28 16:00:02
+- residue cosine, one-letter vs fully atomised (required > 0.85): 0.734
+- random residue pairs: 0.9969
+- generated molecules valid (required >= 0.99): 0.997
+- generated rings closed (required >= 0.98): 1.0
+- PAMPA vs Morgan+RDKit: not finished
+- change before stage1: alignment cosine centred on the shared mean; view B BPE dropout drawn from 0.15/0.3/0.6/1.0; max_tokens 37000 -> 40000
+
+## Downstream, mean over seeds (R2 for permeability, ROC-AUC for PPI)
+
+MAC-PepLM: one pretraining seed, three downstream seeds. The other arms: three pretraining seeds. Same splits.
+
+### full
+
+| benchmark | mac_peplm |
+|---|---|
+| permeability_caco2_random | 0.728 |
+| permeability_caco2_scaffold | 0.562 |
+| permeability_pampa_random | 0.821 |
+| permeability_pampa_scaffold | 0.557 |
+| permeability_random | 0.657 |
+| permeability_scaffold | 0.556 |
+
+### head
+
+| benchmark | mac_peplm |
+|---|---|
+| permeability_caco2_random | 0.619 |
+| permeability_caco2_scaffold | 0.538 |
+| permeability_pampa_random | 0.800 |
+| permeability_pampa_scaffold | 0.586 |
+| permeability_random | 0.665 |
+| permeability_scaffold | 0.567 |
+| ppi_acsm | 0.804 |
+| ppi_chembl_family | 0.795 |
+| ppi_chembl_random | 0.992 |
+| ppi_random | 0.934 |
+
+### linear
+
+| benchmark | mac_peplm |
+|---|---|
+| permeability_caco2_random | 0.542 |
+| permeability_caco2_scaffold | 0.220 |
+| permeability_pampa_random | 0.488 |
+| permeability_pampa_scaffold | 0.434 |
+| permeability_random | 0.334 |
+| permeability_scaffold | 0.370 |
+| ppi_acsm | 0.646 |
+| ppi_chembl_family | 0.790 |
+| ppi_chembl_random | 0.878 |
+| ppi_random | 0.679 |
+

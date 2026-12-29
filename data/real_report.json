@@ -1,0 +1,77 @@
+{
+  "kept": {
+    "chembl": 63309,
+    "chembl natural linear": 4532,
+    "cremp": 36195,
+    "cycpeptmpdb": 5841,
+    "dbaasp": 7188,
+    "surechembl": 233497,
+    "surechembl natural linear": 31664
+  },
+  "downstream_test_molecules": 6083,
+  "sources": {
+    "cycpeptmpdb": {
+      "read": 7988,
+      "prefiltered": 7983,
+      "ok": 7965,
+      "not a peptide": 18,
+      "downstream test molecule removed": 2124
+    },
+    "chembl": {
+      "read": 2897819,
+      "prefiltered": 308026,
+      "not a peptide": 232983,
+      "ok": 73832,
+      "fail:no backbone": 4,
+      "fail:fewer residues than required": 1017,
+      "fail:stereo bond without a single-bonded neighbour": 17,
+      "fail:a small ring spans two slots": 140,
+      "fail:radical": 29,
+      "downstream test molecule removed": 3988,
+      "duplicate": 2003,
+      "fail:round trip mismatch": 1,
+      "fail:element Al": 2,
+      "fail:element Te": 1
+    },
+    "dbaasp": {
+      "read": 8193,
+      "prefiltered": 8193,
+      "ok": 8193,
+      "duplicate": 1005
+    },
+    "cremp": {
+      "read": 36195,
+      "prefiltered": 36195,
+      "ok": 36195
+    },
+    "surechembl": {
+      "read": 31602833,
+      "prefiltered": 2716805,
+      "not a peptide": 2426856,
+      "ok": 282222,
+      "fail:fewer residues than required": 5402,
+      "fail:radical": 1564,
+      "fail:no backbone": 51,
+      "fail:stereo bond without a single-bonded neighbour": 58,
+      "fail:a small ring spans two slots": 382,
+      "fail:round trip mismatch": 195,
+      "fail:element Tc": 2,
+      "fail:canonical SMILES does not re-parse": 16,
+      "duplicate": 16933,
+      "downstream test molecule removed": 128,
+      "fail:element Na": 2,
+      "fail:element As": 11,
+      "fail:element Re": 1,
+      "fail:element Y": 4,
+      "fail:over 600 heavy atoms": 5,
+      "fail:element Sn": 5,
+      "fail:element Rb": 15,
+      "fail:element K": 2,
+      "fail:element Ra": 4,
+      "fail:element Zn": 1,
+      "fail:element Al": 1,
+      "fail:element Cu": 4,
+      "fail:element Rf": 2
+    }
+  }
+}

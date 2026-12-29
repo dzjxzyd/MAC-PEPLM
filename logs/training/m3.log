@@ -1,0 +1,44 @@
+.........                                                                [100%]
+9 passed in 8.03s
+ 
+{
+  "gate": "m3",
+  "passed": true,
+  "checks": {
+    "RoPE invariance (< 1e-6) and grammar tests": {
+      "value": "9 passed in 8.03s",
+      "required": "all pass",
+      "passed": true
+    },
+    "flash vs padded attention, max relative gap": {
+      "value": 0.0006509384838864207,
+      "required": "< 0.05 (bf16)",
+      "passed": true
+    },
+    "compiled vs eager gradients, max relative gap": {
+      "value": 0.0034010738600045443,
+      "required": "< 0.02 (bf16)",
+      "passed": true
+    },
+    "finite loss and gradients, 60 steps": {
+      "value": true,
+      "required": "true",
+      "passed": true
+    },
+    "loss falls on repeated batches": {
+      "value": "16.03 -> 6.25",
+      "required": "lower",
+      "passed": true
+    },
+    "peak memory / GPU memory": {
+      "value": 0.5609518697436031,
+      "required": "< 0.92",
+      "passed": true
+    }
+  },
+  "gpu": "NVIDIA L40S",
+  "tokens_per_second": 94465.37422431125,
+  "peak_gib": 24.946882724761963,
+  "tokens_per_batch": 35071.75,
+  "parameters_m": 157.747232
+}

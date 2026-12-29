@@ -1,0 +1,26 @@
+{
+  "sequences": 13756436,
+  "validation": "first 20000 rows",
+  "residues": 1075128874,
+  "mean_length": 78.15460879547581,
+  "kept": {
+    "uniref50": 12242382,
+    "peptideatlas": 1500000,
+    "propedia": 4696,
+    "dbaasp": 9358
+  },
+  "stats": {
+    "propedia | read": 9117,
+    "propedia | test peptide removed": 3962,
+    "propedia | eligible": 4696,
+    "dbaasp | read": 11883,
+    "dbaasp | eligible": 9358,
+    "dbaasp | test peptide removed": 8,
+    "peptideatlas | read": 5367334,
+    "peptideatlas | eligible": 5366901,
+    "peptideatlas | test peptide removed": 14,
+    "uniref50 | read": 41243524,
+    "uniref50 | eligible": 12242382,
+    "uniref50 | test peptide removed": 2
+  }
+}

@@ -1,0 +1,17 @@
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+esm2_8m hemolytic fold 0: roc_auc 0.8088, best epoch 3 of 8, 15 s
+esm2_8m hemolytic fold 3: roc_auc 0.8719, best epoch 3 of 8, 16 s
+esm2_8m ace_inhibitory fold 0: roc_auc 0.7903, best epoch 4 of 9, 11 s
+esm2_8m ace_inhibitory fold 2: roc_auc 0.7664, best epoch 2 of 7, 8 s
+esm2_8m ace_inhibitory fold 4: roc_auc 0.8406, best epoch 4 of 9, 10 s
+esm2_8m cpp fold 1: roc_auc 0.8239, best epoch 3 of 8, 7 s
+esm2_8m cpp fold 3: roc_auc 0.8552, best epoch 5 of 10, 9 s
+esm2_8m hemolytic_hc50 fold 0: mae 0.4322, best epoch 14 of 19, 13 s
+esm2_8m hemolytic_hc50 fold 3: mae 0.4521, best epoch 6 of 11, 7 s
+esm2_8m bbp fold 0: roc_auc 0.4906, best epoch 4 of 9, 3 s
+esm2_8m bbp fold 1: roc_auc 0.6376, best epoch 8 of 13, 4 s
+esm2_8m bbp fold 2: roc_auc 0.6745, best epoch 6 of 11, 4 s
+esm2_8m bbp fold 3: roc_auc 0.5490, best epoch 1 of 6, 2 s
+esm2_8m quorum_sensing fold 0: roc_auc 0.7458, best epoch 9 of 14, 4 s
+esm2_8m quorum_sensing fold 2: roc_auc 0.8283, best epoch 5 of 10, 3 s
+esm2_8m quorum_sensing fold 3: roc_auc 0.8633, best epoch 12 of 17, 4 s

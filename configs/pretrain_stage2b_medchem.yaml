@@ -1,0 +1,22 @@
+# Stage 2b: 20 % natural + 20 % virtual + 60 % real modified peptides, 15 % of the token budget
+stage: 3
+seed: 42
+mix: {natural: 0.20, virtual: 0.20, real: 0.60}
+p1: 0.10
+p2: 0.05
+lr: 5.0e-5
+lr_end: 5.0e-6
+schedule: linear
+warmup: 100
+steps: 0                 # filled in by hpc/plan_steps.py from measured tokens per sample
+samples_per_batch: 0     # filled in by hpc/plan_steps.py
+accumulate: 3
+max_tokens: 40000
+weight_decay: 0.01
+clip: 1.0
+workers: 8
+log_every: 50
+eval_every: 2000
+eval_batches: 20
+save_every: 1000
+model: {}

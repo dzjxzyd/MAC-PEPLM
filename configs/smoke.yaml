@@ -1,0 +1,23 @@
+# Milestone 4 smoke run: 500k natural + 100k modified peptides, several passes
+stage: 4
+seed: 42
+mix: {natural: 0.70, virtual: 0.15, real: 0.15}
+p1: 0.20
+p2: 0.10
+lr: 3.0e-4
+lr_end: 1.0e-5
+schedule: cosine
+warmup: 500
+steps: 0                 # filled in by hpc/plan_steps.py from measured tokens per sample
+samples_per_batch: 0     # filled in by hpc/plan_steps.py
+accumulate: 3
+max_tokens: 37000
+weight_decay: 0.01
+clip: 1.0
+workers: 8
+log_every: 50
+eval_every: 2000
+eval_batches: 20
+save_every: 1000
+limit: {natural: 500000, virtual: 50000, real: 50000}
+model: {}

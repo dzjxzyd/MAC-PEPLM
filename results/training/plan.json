@@ -1,0 +1,30 @@
+{
+  "stage1": {
+    "tokens_per_sample": 246.193125,
+    "samples_per_batch": 128,
+    "steps": 35771,
+    "tokens": 3381724521.36,
+    "samples": 13736064
+  },
+  "stage2a": {
+    "tokens_per_sample": 109.613125,
+    "samples_per_batch": 290,
+    "steps": 19342,
+    "tokens": 1844519245.4624999,
+    "samples": 16827540
+  },
+  "stage2b": {
+    "tokens_per_sample": 82.6346875,
+    "samples_per_batch": 386,
+    "steps": 9638,
+    "tokens": 922269550.7887499,
+    "samples": 11160804
+  },
+  "smoke": {
+    "tokens_per_sample": 173.6684375,
+    "samples_per_batch": 184,
+    "steps": 6521,
+    "tokens": 625135518.2775,
+    "samples": 3599592
+  }
+}

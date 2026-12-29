@@ -1,0 +1,136 @@
+group,model,source,mean,datasets
+"canonical classification, ROC-AUC",ESM2-150M-F,published,81.52727272727272,22
+"canonical classification, ROC-AUC",DPLM-650M,published,81.2090909090909,22
+"canonical classification, ROC-AUC",DPLM-150M,published,80.90909090909092,22
+"canonical classification, ROC-AUC",PepBERT-large-UniParc,"own, earlier",80.7909090909091,22
+"canonical classification, ROC-AUC",PepBERT-small-UniParc,"own, earlier",80.70000000000002,22
+"canonical classification, ROC-AUC",ESM2-150M,published,80.64545454545454,22
+"canonical classification, ROC-AUC",ESM2-650M,published,80.60909090909091,22
+"canonical classification, ROC-AUC",ESM2-35M,published,80.56363636363635,22
+"canonical classification, ROC-AUC",HELM-BERT,"own, earlier",80.44090909090909,22
+"canonical classification, ROC-AUC",ESM2-8M,published,80.32727272727271,22
+"canonical classification, ROC-AUC",esm2_8m,this script,80.01601715783876,22
+"canonical classification, ROC-AUC",PepBERT-small-UniRef90,"own, earlier",79.72272727272725,22
+"canonical classification, ROC-AUC",PepBERT-large-UniRef100,"own, earlier",79.68181818181817,22
+"canonical classification, ROC-AUC",PepBERT-small-UniRef50,"own, earlier",79.41818181818184,22
+"canonical classification, ROC-AUC",PepBERT-large-UniRef90,"own, earlier",79.34545454545456,22
+"canonical classification, ROC-AUC",PepBERT-large-UniRef50,"own, earlier",79.17272727272726,22
+"canonical classification, ROC-AUC",RF,published,79.16818181818181,22
+"canonical classification, ROC-AUC",PepBERT-small-UniRef100,"own, earlier",79.1,22
+"canonical classification, ROC-AUC",LightGBM,published,78.48181818181818,22
+"canonical classification, ROC-AUC",XGBoost,published,77.96818181818182,22
+"canonical classification, ROC-AUC",mac,this script,77.8185715052963,22
+"canonical classification, ROC-AUC",ESM2-8M-S,published,77.1590909090909,22
+"canonical classification, ROC-AUC",GradBoost,published,76.54090909090908,22
+"canonical classification, ROC-AUC",PepLand,"own, earlier",75.1,22
+"canonical classification, ROC-AUC",AdaBoost,published,73.31363636363636,22
+"canonical classification, ROC-AUC",ChemBERTa,published,73.18636363636364,22
+"canonical classification, ROC-AUC",PepMNet,"own, earlier",72.65,22
+"canonical classification, ROC-AUC",GIN,published,69.53636363636366,22
+"canonical classification, ROC-AUC",GCN,published,69.08181818181819,22
+"canonical classification, ROC-AUC",ProtBERT,published,69.03636363636362,22
+"canonical classification, ROC-AUC",GAT,published,66.08181818181819,22
+"canonical classification, ROC-AUC",PepLand-frozen,"own, earlier",64.99545454545454,22
+"canonical classification, ROC-AUC",Pepland,published,63.90454545454547,22
+"canonical classification, ROC-AUC",PeptideCLM,published,62.93636363636363,22
+"canonical classification, ROC-AUC",PepDoRA,published,62.136363636363626,22
+"canonical regression, MAE",ESM2-650M,published,0.46875,4
+"canonical regression, MAE",ESM2-150M-F,published,0.48624999999999996,4
+"canonical regression, MAE",ESM2-150M,published,0.48625,4
+"canonical regression, MAE",ESM2-35M,published,0.49324999999999997,4
+"canonical regression, MAE",HELM-BERT,"own, earlier",0.4935,4
+"canonical regression, MAE",DPLM-650M,published,0.498,4
+"canonical regression, MAE",ESM2-8M,published,0.503,4
+"canonical regression, MAE",DPLM-150M,published,0.504,4
+"canonical regression, MAE",PepBERT-large-UniRef90,"own, earlier",0.5095000000000001,4
+"canonical regression, MAE",esm2_8m,this script,0.5103239834308625,4
+"canonical regression, MAE",PepBERT-large-UniParc,"own, earlier",0.5117499999999999,4
+"canonical regression, MAE",PepBERT-large-UniRef50,"own, earlier",0.5205000000000001,4
+"canonical regression, MAE",PepBERT-small-UniRef90,"own, earlier",0.52175,4
+"canonical regression, MAE",PepBERT-small-UniRef50,"own, earlier",0.52325,4
+"canonical regression, MAE",PepBERT-small-UniParc,"own, earlier",0.5239999999999999,4
+"canonical regression, MAE",PepBERT-large-UniRef100,"own, earlier",0.52575,4
+"canonical regression, MAE",ESM2-8M-S,published,0.528,4
+"canonical regression, MAE",PepBERT-small-UniRef100,"own, earlier",0.52975,4
+"canonical regression, MAE",mac,this script,0.5334821596741677,4
+"canonical regression, MAE",RF,published,0.55475,4
+"canonical regression, MAE",LightGBM,published,0.55725,4
+"canonical regression, MAE",ChemBERTa,published,0.562,4
+"canonical regression, MAE",XGBoost,published,0.5695,4
+"canonical regression, MAE",PepLand,"own, earlier",0.57625,4
+"canonical regression, MAE",GIN,published,0.5827500000000001,4
+"canonical regression, MAE",ProtBERT,published,0.5835,4
+"canonical regression, MAE",GradBoost,published,0.58575,4
+"canonical regression, MAE",PeptideCLM,published,0.587,4
+"canonical regression, MAE",Pepland,published,0.595,4
+"canonical regression, MAE",PepDoRA,published,0.5970000000000001,4
+"canonical regression, MAE",GAT,published,0.6055,4
+"canonical regression, MAE",PepLand-frozen,"own, earlier",0.607,4
+"canonical regression, MAE",PepMNet,"own, earlier",0.6224999999999999,4
+"canonical regression, MAE",GCN,published,0.632,4
+"canonical regression, MAE",AdaBoost,published,0.63325,4
+"non-canonical classification, ROC-AUC",mac,this script,97.44463404579128,4
+"non-canonical classification, ROC-AUC",HELM-BERT,"own, earlier",96.7,4
+"non-canonical classification, ROC-AUC",XGBoost,published,96.0,4
+"non-canonical classification, ROC-AUC",XGBoost,"own, earlier",96.0,4
+"non-canonical classification, ROC-AUC",RF,published,95.875,4
+"non-canonical classification, ROC-AUC",rf,this script,95.71849648843477,4
+"non-canonical classification, ROC-AUC",LightGBM,published,95.675,4
+"non-canonical classification, ROC-AUC",LightGBM,"own, earlier",95.675,4
+"non-canonical classification, ROC-AUC",GradBoost,published,95.075,4
+"non-canonical classification, ROC-AUC",AdaBoost,published,93.825,4
+"non-canonical classification, ROC-AUC",GIN,published,89.325,4
+"non-canonical classification, ROC-AUC",ChemBERTa,published,89.125,4
+"non-canonical classification, ROC-AUC",PepLand,"own, earlier",87.125,4
+"non-canonical classification, ROC-AUC",GCN,published,86.875,4
+"non-canonical classification, ROC-AUC",Pepland,published,84.8,4
+"non-canonical classification, ROC-AUC",GAT,published,81.225,4
+"non-canonical classification, ROC-AUC",PepLand-frozen,"own, earlier",78.39999999999999,4
+"non-canonical classification, ROC-AUC",PepDoRA,published,72.6,4
+"non-canonical classification, ROC-AUC",PeptideCLM,published,70.30000000000001,4
+"non-canonical regression, MAE",rf,this script,0.6436914827659157,1
+"non-canonical regression, MAE",mac,this script,0.6456972479820251,1
+"non-canonical regression, MAE",RF,published,0.649,1
+"non-canonical regression, MAE",LightGBM,published,0.651,1
+"non-canonical regression, MAE",LightGBM,"own, earlier",0.651,1
+"non-canonical regression, MAE",HELM-BERT,"own, earlier",0.665,1
+"non-canonical regression, MAE",PepLand,"own, earlier",0.676,1
+"non-canonical regression, MAE",GradBoost,published,0.683,1
+"non-canonical regression, MAE",GIN,published,0.701,1
+"non-canonical regression, MAE",XGBoost,published,0.705,1
+"non-canonical regression, MAE",XGBoost,"own, earlier",0.705,1
+"non-canonical regression, MAE",ChemBERTa,published,0.712,1
+"non-canonical regression, MAE",PepLand-frozen,"own, earlier",0.719,1
+"non-canonical regression, MAE",Pepland,published,0.736,1
+"non-canonical regression, MAE",GCN,published,0.754,1
+"non-canonical regression, MAE",GAT,published,0.767,1
+"non-canonical regression, MAE",PeptideCLM,published,0.822,1
+"non-canonical regression, MAE",AdaBoost,published,0.829,1
+"non-canonical regression, MAE",PepDoRA,published,0.879,1
+"peptide-protein, MAE",PepDoRA,published,1.2745000000000002,2
+"peptide-protein, MAE",ChemBERTa,published,1.3235000000000001,2
+"peptide-protein, MAE",mac,this script,1.3391338109970092,2
+"peptide-protein, MAE",ECFP6,published,1.345,2
+"peptide-protein, MAE",ECFP4,published,1.354,2
+"peptide-protein, MAE",PeptideCLM,published,1.354,2
+"peptide-protein, MAE",Pepland,published,1.4405000000000001,2
+"peptide-protein, MAE",GIN,published,1.465,2
+"peptide-protein, ROC-AUC",ESM2-8M-protmean,"own, earlier",62.6,1
+"peptide-protein, ROC-AUC",GIN,published,61.3,1
+"peptide-protein, ROC-AUC",ESM2-8M,published,60.2,1
+"peptide-protein, ROC-AUC",PepBERT-large-UniParc-protmean,"own, earlier",60.1,1
+"peptide-protein, ROC-AUC",Pepland,published,59.6,1
+"peptide-protein, ROC-AUC",PepDoRA,published,59.4,1
+"peptide-protein, ROC-AUC",ESM2-35M,published,57.6,1
+"peptide-protein, ROC-AUC",ESM2-150M-F,published,56.0,1
+"peptide-protein, ROC-AUC",PepBERT-large-UniParc,"own, earlier",56.0,1
+"peptide-protein, ROC-AUC",ESM2-150M,published,55.4,1
+"peptide-protein, ROC-AUC",ECFP4,published,54.4,1
+"peptide-protein, ROC-AUC",ECFP6,published,53.7,1
+"peptide-protein, ROC-AUC",ChemBERTa,published,52.0,1
+"peptide-protein, ROC-AUC",ESM2-650M,published,51.9,1
+"peptide-protein, ROC-AUC",PeptideCLM,published,51.4,1
+"peptide-protein, ROC-AUC",HELM-BERT-protmean-lr2e-5,"own, earlier",51.1,1
+"peptide-protein, ROC-AUC",HELM-BERT-protmean,"own, earlier",50.6,1
+"peptide-protein, ROC-AUC",HELM-BERT,"own, earlier",50.3,1
+"peptide-protein, ROC-AUC",mac,this script,49.63569810462118,1

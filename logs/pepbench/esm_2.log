@@ -1,0 +1,14 @@
+esm2_8m hemolytic fold 1: roc_auc 0.8517, best epoch 2 of 7, 13 s
+esm2_8m hemolytic fold 2: roc_auc 0.8453, best epoch 2 of 7, 14 s
+esm2_8m hemolytic fold 4: roc_auc 0.8549, best epoch 2 of 7, 15 s
+esm2_8m ace_inhibitory fold 1: roc_auc 0.7964, best epoch 1 of 6, 7 s
+esm2_8m ace_inhibitory fold 3: roc_auc 0.8141, best epoch 2 of 7, 8 s
+esm2_8m cpp fold 0: roc_auc 0.8570, best epoch 3 of 8, 7 s
+esm2_8m cpp fold 2: roc_auc 0.8112, best epoch 2 of 7, 6 s
+esm2_8m cpp fold 4: roc_auc 0.7462, best epoch 3 of 8, 7 s
+esm2_8m hemolytic_hc50 fold 1: mae 0.4107, best epoch 9 of 14, 9 s
+esm2_8m hemolytic_hc50 fold 2: mae 0.4557, best epoch 3 of 8, 5 s
+esm2_8m hemolytic_hc50 fold 4: mae 0.4058, best epoch 16 of 21, 16 s
+esm2_8m bbp fold 4: roc_auc 0.7936, best epoch 7 of 12, 4 s
+esm2_8m quorum_sensing fold 1: roc_auc 0.8485, best epoch 14 of 19, 5 s
+esm2_8m quorum_sensing fold 4: roc_auc 0.9192, best epoch 14 of 19, 4 s

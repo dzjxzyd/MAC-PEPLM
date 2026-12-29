@@ -1,0 +1,23 @@
+{
+  "gate": "m1",
+  "passed": true,
+  "checks": {
+    "unit tests, 8 hard topologies": {
+      "value": "16 passed in 0.42s",
+      "required": "all pass",
+      "passed": true
+    },
+    "CycPeptMPDB split rate %": {
+      "value": 100.0,
+      "required": ">= 98",
+      "passed": true
+    },
+    "stereo-exact round trip of split molecules %": {
+      "value": 100.0,
+      "required": "= 100.00",
+      "passed": true
+    }
+  },
+  "molecules": 7988,
+  "failures": []
+}

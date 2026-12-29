@@ -1,0 +1,42 @@
+[2026-12-28 13:38:49] m1: start
+[2026-12-28 13:38:56] m1: done
+[2026-12-28 13:38:56] m2: start
+[2026-12-28 13:41:28] m2: done
+[2026-12-28 13:41:28] plan: start
+[2026-12-28 13:41:38] plan: done
+[2026-12-28 13:41:38] m3: start
+[2026-12-28 13:42:51] m3: done
+[2026-12-28 13:51:19] m3: start
+[2026-12-28 13:52:15] m3: done
+[2026-12-28 13:52:34] m1: already passed
+[2026-12-28 13:52:34] m2: already passed
+[2026-12-28 13:52:34] plan: already there
+[2026-12-28 13:52:34] m3: already passed
+[2026-12-28 13:52:34] smoke: start
+[2026-12-28 15:47:59] smoke: done
+[2026-12-28 15:47:59] m4: start
+[2026-12-28 16:00:00] m4: FAILED (exit 143), see /workspace/mac_peplm_vm/runs/vm1/logs/m4.log
+[2026-12-28 16:00:02] m4: stopped by hand. The project owner decided to go straight to the large-scale training; PAMPA part of m4 not finished
+[2026-12-28 16:00:36] stage1: start
+[2026-12-28 16:21:15] stage1: checkpoint saved after a stop signal; run the same command again to continue
+[2026-12-28 16:21:15] stage1: attempt 1 set aside in stage1_try1_centred (slot vectors collapsed onto one direction); alignment loss changed to a contrastive one
+[2026-12-28 16:22:03] stage1: start
+[2026-12-29 03:21:37] stage1: done
+[2026-12-29 03:21:37] stage2a: start
+[2026-12-29 09:29:21] stage2a: done
+[2026-12-29 09:29:21] stage2b: start
+[2026-12-29 12:29:19] stage2b: done
+[2026-12-29 12:29:19] downstream_42: start
+[2026-12-29 12:29:25] downstream_43: start (parallel)
+[2026-12-29 12:29:25] downstream_44: start (parallel)
+[2026-12-29 15:50:32] downstream_42: done
+[2026-12-29 15:50:32] downstream_43: start
+[2026-12-29 15:53:45] downstream_43: done (parallel)
+[2026-12-29 15:53:48] downstream_43: done
+[2026-12-29 15:53:48] downstream_44: start
+[2026-12-29 15:54:19] downstream_44: done (parallel)
+[2026-12-29 15:54:22] downstream_44: done
+[2026-12-29 15:54:22] finalize: start
+[2026-12-29 15:54:22] finalize: done
+[2026-12-29 15:54:40] pepbench: start
+[2026-12-29 17:27:58] pepbench: done

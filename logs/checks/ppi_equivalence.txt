@@ -1,0 +1,4 @@
+helm ppi_acsm vectors 9165 missing 0 96 s
+helm ppi_acsm epochs 70 {'roc_auc': 0.8681, 'pr_auc': 0.6852, 'balanced_accuracy': 0.7212, 'mcc': 0.5264, 'f1': 0.5866, 'accuracy': 0.8637, 'precision': 0.7452, 'recall': 0.4836, 'val_loss': 0.2208} 4077 s
+bsmi ppi_acsm vectors 9165 missing 0 147 s
+bsmi ppi_acsm epochs 70 {'roc_auc': 0.8623, 'pr_auc': 0.6869, 'balanced_accuracy': 0.7192, 'mcc': 0.5319, 'f1': 0.5861, 'accuracy': 0.8658, 'precision': 0.7652, 'recall': 0.4749, 'val_loss': 0.2294} 3791 s

@@ -1,0 +1,22 @@
+# Stage 1: natural peptides, 55 % of the token budget; one pass over ~15 M sequences
+stage: 1
+seed: 42
+mix: {natural: 1.0}
+p1: 0.25
+p2: 0.10
+lr: 3.0e-4
+lr_end: 1.0e-4
+schedule: cosine
+warmup: 1000
+steps: 0                 # filled in by hpc/plan_steps.py from measured tokens per sample
+samples_per_batch: 0     # filled in by hpc/plan_steps.py
+accumulate: 3
+max_tokens: 40000
+weight_decay: 0.01
+clip: 1.0
+workers: 8
+log_every: 50
+eval_every: 2000
+eval_batches: 20
+save_every: 1000
+model: {}

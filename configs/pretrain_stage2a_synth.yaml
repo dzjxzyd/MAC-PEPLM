@@ -1,0 +1,22 @@
+# Stage 2a: 30 % natural replay + 70 % virtual modified and macrocyclic peptides, 30 % of the token budget
+stage: 2
+seed: 42
+mix: {natural: 0.30, virtual: 0.70}
+p1: 0.15
+p2: 0.10
+lr: 1.5e-4
+lr_end: 5.0e-5
+schedule: cosine
+warmup: 200
+steps: 0                 # filled in by hpc/plan_steps.py from measured tokens per sample
+samples_per_batch: 0     # filled in by hpc/plan_steps.py
+accumulate: 3
+max_tokens: 42000
+weight_decay: 0.01
+clip: 1.0
+workers: 8
+log_every: 50
+eval_every: 2000
+eval_batches: 20
+save_every: 1000
+model: {}

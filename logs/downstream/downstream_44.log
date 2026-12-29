@@ -1,0 +1,26 @@
+permeability_random head {'mse': 0.2269, 'rmse': 0.4763, 'mae': 0.3195, 'r2': 0.6513, 'pearson': 0.8079, 'val_mse': 0.1678}
+permeability_random linear {'mse': 0.4333, 'rmse': 0.6583, 'mae': 0.471, 'r2': 0.3339, 'pearson': 0.5783, 'val_mse': 0.3728}
+permeability_random full {'mse': 0.2249, 'rmse': 0.4743, 'mae': 0.305, 'r2': 0.6542, 'pearson': 0.8151, 'val_mse': 0.1542}
+permeability_scaffold head {'mse': 0.1789, 'rmse': 0.423, 'mae': 0.3206, 'r2': 0.561, 'pearson': 0.7699, 'val_mse': 0.2057}
+permeability_scaffold linear {'mse': 0.2602, 'rmse': 0.5101, 'mae': 0.3874, 'r2': 0.3616, 'pearson': 0.6221, 'val_mse': 0.383}
+permeability_scaffold full {'mse': 0.1769, 'rmse': 0.4207, 'mae': 0.3036, 'r2': 0.5658, 'pearson': 0.7554, 'val_mse': 0.1944}
+permeability_pampa_random head {'mse': 0.1273, 'rmse': 0.3567, 'mae': 0.2657, 'r2': 0.7985, 'pearson': 0.8949, 'val_mse': 0.1431}
+permeability_pampa_random linear {'mse': 0.3223, 'rmse': 0.5677, 'mae': 0.4, 'r2': 0.4898, 'pearson': 0.7008, 'val_mse': 0.2911}
+permeability_pampa_random full {'mse': 0.111, 'rmse': 0.3332, 'mae': 0.2395, 'r2': 0.8242, 'pearson': 0.9082, 'val_mse': 0.1363}
+permeability_pampa_scaffold head {'mse': 0.1502, 'rmse': 0.3876, 'mae': 0.2988, 'r2': 0.5837, 'pearson': 0.7941, 'val_mse': 0.1626}
+permeability_pampa_scaffold linear {'mse': 0.2184, 'rmse': 0.4674, 'mae': 0.3688, 'r2': 0.3947, 'pearson': 0.7071, 'val_mse': 0.4161}
+permeability_pampa_scaffold full {'mse': 0.1716, 'rmse': 0.4142, 'mae': 0.2996, 'r2': 0.5245, 'pearson': 0.731, 'val_mse': 0.1481}
+permeability_caco2_random head {'mse': 0.2172, 'rmse': 0.466, 'mae': 0.36, 'r2': 0.6338, 'pearson': 0.8066, 'val_mse': 0.1948}
+permeability_caco2_random linear {'mse': 0.2736, 'rmse': 0.5231, 'mae': 0.4142, 'r2': 0.5387, 'pearson': 0.7427, 'val_mse': 0.2676}
+permeability_caco2_random full {'mse': 0.1782, 'rmse': 0.4221, 'mae': 0.3128, 'r2': 0.6996, 'pearson': 0.8482, 'val_mse': 0.1275}
+permeability_caco2_scaffold head {'mse': 0.2339, 'rmse': 0.4837, 'mae': 0.3725, 'r2': 0.4828, 'pearson': 0.7194, 'val_mse': 0.1741}
+permeability_caco2_scaffold linear {'mse': 0.3406, 'rmse': 0.5836, 'mae': 0.4614, 'r2': 0.2469, 'pearson': 0.5533, 'val_mse': 0.1958}
+permeability_caco2_scaffold full {'mse': 0.2177, 'rmse': 0.4666, 'mae': 0.3716, 'r2': 0.5187, 'pearson': 0.7702, 'val_mse': 0.1189}
+ppi_random head {'roc_auc': 0.9387, 'pr_auc': 0.8237, 'balanced_accuracy': 0.8483, 'mcc': 0.7062, 'f1': 0.7638, 'accuracy': 0.9072, 'precision': 0.7778, 'recall': 0.7502, 'val_loss': 0.3349}
+ppi_random linear {'roc_auc': 0.679, 'pr_auc': 0.3431, 'balanced_accuracy': 0.5113, 'mcc': 0.0902, 'f1': 0.0536, 'accuracy': 0.8011, 'precision': 0.5567, 'recall': 0.0282, 'val_loss': 0.5825}
+ppi_acsm head {'roc_auc': 0.8085, 'pr_auc': 0.5785, 'balanced_accuracy': 0.6615, 'mcc': 0.4137, 'f1': 0.4755, 'accuracy': 0.8376, 'precision': 0.6718, 'recall': 0.368, 'val_loss': 0.3044}
+ppi_acsm linear {'roc_auc': 0.6456, 'pr_auc': 0.289, 'balanced_accuracy': 0.5028, 'mcc': 0.0243, 'f1': 0.0245, 'accuracy': 0.7968, 'precision': 0.3057, 'recall': 0.0128, 'val_loss': 0.5756}
+ppi_chembl_random head {'roc_auc': 0.9932, 'pr_auc': 0.9769, 'balanced_accuracy': 0.9691, 'mcc': 0.9295, 'f1': 0.9437, 'accuracy': 0.9772, 'precision': 0.9321, 'recall': 0.9556, 'val_loss': 0.0955}
+ppi_chembl_random linear {'roc_auc': 0.8784, 'pr_auc': 0.7168, 'balanced_accuracy': 0.6998, 'mcc': 0.5043, 'f1': 0.5527, 'accuracy': 0.8599, 'precision': 0.7645, 'recall': 0.4329, 'val_loss': 0.3994}
+ppi_chembl_family head {'roc_auc': 0.8307, 'pr_auc': 0.5236, 'balanced_accuracy': 0.5931, 'mcc': 0.2845, 'f1': 0.3256, 'accuracy': 0.8152, 'precision': 0.6023, 'recall': 0.2231, 'val_loss': 0.1016}
+ppi_chembl_family linear {'roc_auc': 0.7979, 'pr_auc': 0.5374, 'balanced_accuracy': 0.665, 'mcc': 0.4213, 'f1': 0.4824, 'accuracy': 0.8394, 'precision': 0.6786, 'recall': 0.3742, 'val_loss': 0.3841}

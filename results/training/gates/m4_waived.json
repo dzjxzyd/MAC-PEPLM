@@ -1,0 +1,3 @@
+{"passed": false, "waived_by_project_owner": "2026-12-28 16:00:02", "residue cosine, one-letter vs fully atomised (required > 0.85)": 0.7340, "random residue pairs": 0.9969,
+ "generated molecules valid (required >= 0.99)": 0.997, "generated rings closed (required >= 0.98)": 1.0, "PAMPA vs Morgan+RDKit": "not finished",
+ "change before stage1": "alignment cosine centred on the shared mean; view B BPE dropout drawn from 0.15/0.3/0.6/1.0; max_tokens 37000 -> 40000"}

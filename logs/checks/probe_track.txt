@@ -1,0 +1,120 @@
+step 1000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.507 | Morgan+RDKit ridge 0.526 | difference -0.018 [-0.062, 0.026]
+permeability_pampa_scaffold  probe R2 0.216 | Morgan+RDKit ridge 0.423 | difference -0.207 [-0.263, -0.152]
+13 s, peak 1.5 GB
+step 2000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.494 | Morgan+RDKit ridge 0.526 | difference -0.032 [-0.111, 0.036]
+permeability_pampa_scaffold  probe R2 0.317 | Morgan+RDKit ridge 0.423 | difference -0.106 [-0.153, -0.058]
+19 s, peak 1.5 GB
+step 3000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.474 | Morgan+RDKit ridge 0.526 | difference -0.051 [-0.105, 0.000]
+permeability_pampa_scaffold  probe R2 0.344 | Morgan+RDKit ridge 0.423 | difference -0.079 [-0.128, -0.030]
+13 s, peak 1.5 GB
+step 4000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.502 | Morgan+RDKit ridge 0.526 | difference -0.023 [-0.082, 0.031]
+permeability_pampa_scaffold  probe R2 0.386 | Morgan+RDKit ridge 0.423 | difference -0.037 [-0.090, 0.015]
+12 s, peak 1.5 GB
+step 5000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.520 | Morgan+RDKit ridge 0.526 | difference -0.005 [-0.057, 0.047]
+permeability_pampa_scaffold  probe R2 0.300 | Morgan+RDKit ridge 0.423 | difference -0.123 [-0.163, -0.083]
+12 s, peak 1.5 GB
+step 6000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.500 | Morgan+RDKit ridge 0.526 | difference -0.026 [-0.082, 0.030]
+permeability_pampa_scaffold  probe R2 0.331 | Morgan+RDKit ridge 0.423 | difference -0.092 [-0.131, -0.055]
+16 s, peak 1.5 GB
+step 7000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.531 | Morgan+RDKit ridge 0.526 | difference +0.005 [-0.053, 0.059]
+permeability_pampa_scaffold  probe R2 0.399 | Morgan+RDKit ridge 0.423 | difference -0.024 [-0.081, 0.025]
+17 s, peak 1.5 GB
+step 8000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.540 | Morgan+RDKit ridge 0.526 | difference +0.014 [-0.031, 0.062]
+permeability_pampa_scaffold  probe R2 0.360 | Morgan+RDKit ridge 0.423 | difference -0.063 [-0.098, -0.026]
+12 s, peak 1.5 GB
+step 9000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.531 | Morgan+RDKit ridge 0.526 | difference +0.005 [-0.057, 0.064]
+permeability_pampa_scaffold  probe R2 0.305 | Morgan+RDKit ridge 0.423 | difference -0.118 [-0.165, -0.072]
+14 s, peak 1.5 GB
+step 10000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.535 | Morgan+RDKit ridge 0.526 | difference +0.009 [-0.053, 0.069]
+permeability_pampa_scaffold  probe R2 0.271 | Morgan+RDKit ridge 0.423 | difference -0.152 [-0.244, -0.072]
+113 s, peak 1.5 GB
+step 11000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.527 | Morgan+RDKit ridge 0.526 | difference +0.002 [-0.069, 0.066]
+permeability_pampa_scaffold  probe R2 0.379 | Morgan+RDKit ridge 0.423 | difference -0.044 [-0.094, 0.006]
+12 s, peak 1.5 GB
+step 12000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.524 | Morgan+RDKit ridge 0.526 | difference -0.001 [-0.068, 0.059]
+permeability_pampa_scaffold  probe R2 0.291 | Morgan+RDKit ridge 0.423 | difference -0.132 [-0.186, -0.079]
+14 s, peak 1.5 GB
+step 13000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.527 | Morgan+RDKit ridge 0.526 | difference +0.001 [-0.050, 0.053]
+permeability_pampa_scaffold  probe R2 0.351 | Morgan+RDKit ridge 0.423 | difference -0.072 [-0.111, -0.032]
+16 s, peak 1.5 GB
+step 14000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.535 | Morgan+RDKit ridge 0.526 | difference +0.009 [-0.059, 0.070]
+permeability_pampa_scaffold  probe R2 0.344 | Morgan+RDKit ridge 0.423 | difference -0.079 [-0.124, -0.034]
+14 s, peak 1.5 GB
+step 15000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.524 | Morgan+RDKit ridge 0.526 | difference -0.001 [-0.067, 0.059]
+permeability_pampa_scaffold  probe R2 0.345 | Morgan+RDKit ridge 0.423 | difference -0.078 [-0.118, -0.035]
+14 s, peak 1.5 GB
+step 16000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.534 | Morgan+RDKit ridge 0.526 | difference +0.008 [-0.058, 0.068]
+permeability_pampa_scaffold  probe R2 0.367 | Morgan+RDKit ridge 0.423 | difference -0.056 [-0.096, -0.014]
+19 s, peak 1.5 GB
+step 17000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.542 | Morgan+RDKit ridge 0.526 | difference +0.016 [-0.042, 0.071]
+permeability_pampa_scaffold  probe R2 0.267 | Morgan+RDKit ridge 0.423 | difference -0.155 [-0.213, -0.100]
+14 s, peak 1.5 GB
+step 18000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.537 | Morgan+RDKit ridge 0.526 | difference +0.012 [-0.044, 0.066]
+permeability_pampa_scaffold  probe R2 0.316 | Morgan+RDKit ridge 0.423 | difference -0.107 [-0.150, -0.064]
+12 s, peak 1.5 GB
+step 19000 /workspace/mac_peplm_vm/runs/vm1/stage2a/last.pt
+permeability_pampa_random    probe R2 0.548 | Morgan+RDKit ridge 0.526 | difference +0.022 [-0.035, 0.078]
+permeability_pampa_scaffold  probe R2 0.309 | Morgan+RDKit ridge 0.423 | difference -0.114 [-0.158, -0.072]
+15 s, peak 1.5 GB
+step 19342 /workspace/mac_peplm_vm/runs/vm1/stage2a/model.pt
+permeability_pampa_random    probe R2 0.543 | Morgan+RDKit ridge 0.526 | difference +0.018 [-0.033, 0.069]
+permeability_pampa_scaffold  probe R2 0.304 | Morgan+RDKit ridge 0.423 | difference -0.119 [-0.164, -0.073]
+12 s, peak 1.5 GB
+step 1000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.559 | Morgan+RDKit ridge 0.526 | difference +0.034 [-0.019, 0.086]
+permeability_pampa_scaffold  probe R2 0.391 | Morgan+RDKit ridge 0.423 | difference -0.031 [-0.073, 0.008]
+12 s, peak 1.5 GB
+step 2000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.560 | Morgan+RDKit ridge 0.526 | difference +0.034 [-0.026, 0.091]
+permeability_pampa_scaffold  probe R2 0.405 | Morgan+RDKit ridge 0.423 | difference -0.018 [-0.061, 0.024]
+12 s, peak 1.5 GB
+step 3000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.563 | Morgan+RDKit ridge 0.526 | difference +0.038 [-0.015, 0.090]
+permeability_pampa_scaffold  probe R2 0.331 | Morgan+RDKit ridge 0.423 | difference -0.092 [-0.182, -0.016]
+12 s, peak 1.5 GB
+step 4000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.565 | Morgan+RDKit ridge 0.526 | difference +0.039 [-0.012, 0.091]
+permeability_pampa_scaffold  probe R2 0.308 | Morgan+RDKit ridge 0.423 | difference -0.115 [-0.158, -0.075]
+12 s, peak 1.5 GB
+step 5000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.577 | Morgan+RDKit ridge 0.526 | difference +0.051 [-0.005, 0.105]
+permeability_pampa_scaffold  probe R2 0.331 | Morgan+RDKit ridge 0.423 | difference -0.092 [-0.135, -0.048]
+12 s, peak 1.5 GB
+step 6000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.558 | Morgan+RDKit ridge 0.526 | difference +0.032 [-0.021, 0.083]
+permeability_pampa_scaffold  probe R2 0.349 | Morgan+RDKit ridge 0.423 | difference -0.073 [-0.127, -0.024]
+12 s, peak 1.5 GB
+step 7000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.559 | Morgan+RDKit ridge 0.526 | difference +0.033 [-0.026, 0.088]
+permeability_pampa_scaffold  probe R2 0.318 | Morgan+RDKit ridge 0.423 | difference -0.105 [-0.145, -0.067]
+12 s, peak 1.5 GB
+step 8000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.564 | Morgan+RDKit ridge 0.526 | difference +0.039 [-0.017, 0.089]
+permeability_pampa_scaffold  probe R2 0.315 | Morgan+RDKit ridge 0.423 | difference -0.108 [-0.172, -0.047]
+12 s, peak 1.5 GB
+step 9000 /workspace/mac_peplm_vm/runs/vm1/stage2b/last.pt
+permeability_pampa_random    probe R2 0.569 | Morgan+RDKit ridge 0.526 | difference +0.043 [-0.012, 0.095]
+permeability_pampa_scaffold  probe R2 0.355 | Morgan+RDKit ridge 0.423 | difference -0.068 [-0.122, -0.016]
+12 s, peak 1.5 GB
+step 9638 /workspace/mac_peplm_vm/runs/vm1/stage2b/model.pt
+permeability_pampa_random    probe R2 0.567 | Morgan+RDKit ridge 0.526 | difference +0.041 [-0.018, 0.094]
+permeability_pampa_scaffold  probe R2 0.326 | Morgan+RDKit ridge 0.423 | difference -0.097 [-0.155, -0.043]
+11 s, peak 1.5 GB

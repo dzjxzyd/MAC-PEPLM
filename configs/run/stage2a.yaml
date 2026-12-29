@@ -1,0 +1,23 @@
+stage: 2
+seed: 42
+mix:
+  natural: 0.3
+  virtual: 0.7
+p1: 0.15
+p2: 0.1
+lr: 0.00015
+lr_end: 5.0e-05
+schedule: cosine
+warmup: 200
+steps: 19342
+samples_per_batch: 290
+accumulate: 3
+max_tokens: 42000
+weight_decay: 0.01
+clip: 1.0
+workers: 8
+log_every: 50
+eval_every: 2000
+eval_batches: 20
+save_every: 1000
+model: {}

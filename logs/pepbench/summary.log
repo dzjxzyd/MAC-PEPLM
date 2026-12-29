@@ -1,0 +1,80 @@
+# PepBenchmark (PepBenchData-50)
+
+Finished runs: {'esm2_8m': 130, 'mac': 170, 'rf': 25}
+
+## canonical classification, ROC-AUC (22 data sets)
+
+Mean over the data sets, best first: ESM2-150M-F 81.53, DPLM-650M 81.21, DPLM-150M 80.91, ESM2-150M 80.65, ESM2-650M 80.61, ESM2-35M 80.56, ESM2-8M 80.33, **esm2_8m 80.02**, RF 79.17, LightGBM 78.48, XGBoost 77.97, **mac 77.82**, ESM2-8M-S 77.16, GradBoost 76.54, AdaBoost 73.31, ChemBERTa 73.19, GIN 69.54, GCN 69.08, ProtBERT 69.04, GAT 66.08, Pepland 63.90, PeptideCLM 62.94, PepDoRA 62.14
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| ace_inhibitory | 79.1 ± 1.2 | 13 of 22 | RF 82.2 | 79.3 | 96% | 80.2 / 79.2 | - |
+| allergen | 87.9 ± 2.3 | 4 of 22 | ESM2-150M 90.2 | 88.6 | 86% | 87.3 / 88.3 | - |
+| antiaging | 55.7 ± 6.8 | 16 of 22 | ESM2-35M 67.2 | 56.7 | 92% | 63.6 / 61.4 | - |
+| antibacterial | 92.6 ± 0.4 | 5 of 22 | ESM2-150M-F 93.2 | 92.6 | 73% | 92.2 / 92.0 | - |
+| anticancer | 90.8 ± 1.2 | 8 of 22 | DPLM-650M 92.5 | 90.2 | 77% | 90.7 / 92.3 | - |
+| antidiabetic | 71.5 ± 3.4 | 9 of 22 | ESM2-650M 74.6 | 71.7 | 92% | 70.6 / 72.9 | - |
+| antifungal | 90.0 ± 0.7 | 8 of 22 | ESM2-150M-F 91.1 | 89.4 | 72% | 90.3 / 90.6 | - |
+| antiinflamatory | 75.8 ± 1.8 | 8 of 22 | ESM2-150M-F 79.9 | 76.1 | 87% | 77.5 / 77.3 | - |
+| antimicrobial | 92.1 ± 0.3 | 8 of 22 | ESM2-150M-F 93.2 | 91.7 | 79% | 92.4 / 92.3 | - |
+| antioxidant | 63.2 ± 3.4 | 12 of 22 | RF 68.1 | 63.2 | 93% | 66.3 / 67.4 | - |
+| antiparasitic | 87.4 ± 2.3 | 9 of 22 | DPLM-150M 91.8 | 85.6 | 72% | 91.0 / 90.7 | - |
+| antiviral | 84.7 ± 1.5 | 8 of 22 | ESM2-150M-F 87.1 | 83.0 | 79% | 86.1 / 86.0 | - |
+| bbp | 59.4 ± 5.8 | 20 of 22 | ESM2-8M-S 71.6 | 60.1 | 89% | 62.9 / 66.8 | - |
+| cpp | 73.4 ± 5.4 | 15 of 22 | DPLM-650M 83.8 | 73.7 | 86% | 81.9 / 80.5 | - |
+| dppiv_inhibitors | 78.4 ± 3.1 | 12 of 22 | DPLM-150M 84.4 | 77.9 | 94% | 78.8 / 81.5 | - |
+| hemolytic | 83.1 ± 2.3 | 8 of 22 | DPLM-650M 86.0 | 84.8 | 67% | 84.7 / 84.5 | - |
+| neuropeptide | 84.6 ± 1.7 | 8 of 22 | DPLM-650M 88.0 | 84.6 | 88% | 85.0 / 85.2 | - |
+| neurotoxin | 62.7 ± 2.5 | 10 of 22 | ESM2-150M-F 73.0 | 65.4 | 54% | 67.0 / 66.5 | - |
+| nonfouling | 76.9 ± 1.5 | 10 of 22 | ESM2-150M-F 78.2 | 77.6 | 98% | 77.9 / 77.3 | - |
+| quorum_sensing | 78.5 ± 2.4 | 11 of 22 | ESM2-150M-F 86.6 | 80.5 | 89% | 84.1 / 85.2 | - |
+| toxicity | 64.6 ± 2.3 | 10 of 22 | ESM2-150M-F 78.0 | 66.5 | 56% | 71.3 / 69.6 | - |
+| ttca | 79.7 ± 5.4 | 5 of 22 | DPLM-650M 82.9 | 80.7 | 90% | 78.7 / 79.7 | - |
+
+## canonical regression, MAE (4 data sets)
+
+Mean over the data sets, best first: ESM2-650M 0.4688, ESM2-150M-F 0.4862, ESM2-150M 0.4863, ESM2-35M 0.4932, DPLM-650M 0.4980, ESM2-8M 0.5030, DPLM-150M 0.5040, **esm2_8m 0.5103**, ESM2-8M-S 0.5280, **mac 0.5335**, RF 0.5547, LightGBM 0.5573, ChemBERTa 0.5620, XGBoost 0.5695, GIN 0.5828, ProtBERT 0.5835, GradBoost 0.5857, PeptideCLM 0.5870, Pepland 0.5950, PepDoRA 0.5970, GAT 0.6055, GCN 0.6320, AdaBoost 0.6332
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| antimicrobial_E_coli_mic | 0.551 ± 0.012 | 9 of 22 | ESM2-650M 0.488 | 0.598 | 20% | 0.544 / 0.539 | - |
+| antimicrobial_P_aeruginosa_mic | 0.543 ± 0.028 | 13 of 22 | ESM2-650M 0.471 | 0.528 | 22% | 0.493 / 0.506 | - |
+| antimicrobial_S_aureus_mic | 0.571 ± 0.012 | 9 of 22 | ESM2-650M 0.522 | 0.529 | 27% | 0.573 / 0.545 | - |
+| hemolytic_hc50 | 0.469 ± 0.022 | 9 of 22 | ESM2-650M 0.394 | 0.450 | 72% | 0.431 / 0.422 | - |
+
+## non-canonical classification, ROC-AUC (4 data sets)
+
+Mean over the data sets, best first: **mac 97.44**, XGBoost 96.00, RF 95.88, **rf 95.72**, LightGBM 95.67, GradBoost 95.08, AdaBoost 93.83, GIN 89.33, ChemBERTa 89.12, GCN 86.88, Pepland 84.80, GAT 81.22, PepDoRA 72.60, PeptideCLM 70.30
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| nc-antibacterial | 96.2 ± 1.2 | 1 of 13 | RF 94.4 | 88.6 | 88% | - | 93.9 / 94.4 |
+| nc-antifungal | 98.1 ± 1.7 | 1 of 13 | XGBoost 96.5 | - | 82% | - | 95.7 / 95.4 |
+| nc-antimicrobial | 97.5 ± 1.5 | 4 of 13 | LightGBM 97.8 | 97.2 | 88% | - | 97.5 / 97.6 |
+| nc-hemolytic | 97.9 ± 0.5 | 1 of 13 | LightGBM 96.3 | 97.1 | 91% | - | 95.8 / 96.1 |
+
+## non-canonical regression, MAE (1 data sets)
+
+Mean over the data sets, best first: **rf 0.6437**, **mac 0.6457**, RF 0.6490, LightGBM 0.6510, GradBoost 0.6830, GIN 0.7010, XGBoost 0.7050, ChemBERTa 0.7120, Pepland 0.7360, GCN 0.7540, GAT 0.7670, PeptideCLM 0.8220, AdaBoost 0.8290, PepDoRA 0.8790
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| nc-cpp_pampa | 0.646 ± 0.033 | 1 of 13 | RF 0.649 | 0.629 | 23% | - | 0.644 / 0.649 |
+
+## peptide-protein, MAE (2 data sets)
+
+Mean over the data sets, best first: PepDoRA 1.2745, ChemBERTa 1.3235, **mac 1.3391**, ECFP6 1.3450, ECFP4 1.3540, PeptideCLM 1.3540, Pepland 1.4405, GIN 1.4650
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| PpI_ba | 1.075 ± 0.075 | 8 of 13 | ChemBERTa 1.034 | 1.071 | 71% | - | - |
+| nc-PpI_ba | 1.604 ± 0.312 | 3 of 8 | PepDoRA 1.465 | - | 66% | - | - |
+
+## peptide-protein, ROC-AUC (1 data sets)
+
+Mean over the data sets, best first: GIN 61.30, ESM2-8M 60.20, Pepland 59.60, PepDoRA 59.40, ESM2-35M 57.60, ESM2-150M-F 56.00, ESM2-150M 55.40, ECFP4 54.40, ECFP6 53.70, ChemBERTa 52.00, ESM2-650M 51.90, PeptideCLM 51.40, **mac 49.64**
+
+| data set | mac | rank | best published | mac, unseen test peptides | unseen share | esm2_8m here / published | rf here / published |
+|---|---|---|---|---|---|---|---|
+| PpI | 49.6 ± 0.9 | 13 of 13 | GIN 61.3 | 48.3 | 70% | - | - |
+

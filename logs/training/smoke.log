@@ -1,0 +1,143 @@
+157.7M parameters; 6521 steps x 3 x 184 samples x 1 GPU
+train 50 loss=14.53 span=4.833 mdlm=9.613 mtr=0.4161 align=0.7641 acc_span=0.1105 acc_mdlm=0.3002 grad=5.304 lr=3e-05 tokens_per_s=8.37e+04 gpu_gib=26.37
+train 100 loss=8.626 span=2.919 mdlm=5.656 mtr=0.1814 align=0.65 acc_span=0.3222 acc_mdlm=0.4628 grad=3.406 lr=6e-05 tokens_per_s=9.432e+04 gpu_gib=26.37
+train 150 loss=7 span=2.422 mdlm=4.56 mtr=0.09406 align=0.1717 acc_span=0.3635 acc_mdlm=0.5194 grad=5.11 lr=9e-05 tokens_per_s=9.412e+04 gpu_gib=26.37
+train 200 loss=6.395 span=2.192 mdlm=4.189 mtr=0.08033 align=0.119 acc_span=0.3981 acc_mdlm=0.5369 grad=3.507 lr=0.00012 tokens_per_s=9.396e+04 gpu_gib=26.37
+train 250 loss=6.101 span=2.09 mdlm=4 mtr=0.06847 align=0.08699 acc_span=0.4146 acc_mdlm=0.5446 grad=2.675 lr=0.00015 tokens_per_s=9.398e+04 gpu_gib=26.37
+train 300 loss=5.991 span=2.052 mdlm=3.929 mtr=0.06091 align=0.06263 acc_span=0.4198 acc_mdlm=0.5484 grad=2.259 lr=0.00018 tokens_per_s=9.395e+04 gpu_gib=26.37
+train 350 loss=5.879 span=2.019 mdlm=3.852 mtr=0.05712 align=0.05046 acc_span=0.4249 acc_mdlm=0.5496 grad=2.037 lr=0.00021 tokens_per_s=9.324e+04 gpu_gib=26.37
+train 400 loss=5.755 span=1.991 mdlm=3.757 mtr=0.05145 align=0.04104 acc_span=0.4282 acc_mdlm=0.5536 grad=2.198 lr=0.00024 tokens_per_s=9.388e+04 gpu_gib=26.37
+train 450 loss=5.747 span=1.982 mdlm=3.759 mtr=0.05054 align=0.03329 acc_span=0.4297 acc_mdlm=0.553 grad=1.476 lr=0.00027 tokens_per_s=9.382e+04 gpu_gib=26.37
+train 500 loss=5.693 span=1.972 mdlm=3.716 mtr=0.04525 align=0.02435 acc_span=0.4312 acc_mdlm=0.5536 grad=1.992 lr=0.0003 tokens_per_s=9.388e+04 gpu_gib=26.39
+train 550 loss=5.664 span=1.961 mdlm=3.697 mtr=0.04451 align=0.02146 acc_span=0.4322 acc_mdlm=0.5549 grad=1.42 lr=0.0003 tokens_per_s=9.394e+04 gpu_gib=26.39
+train 600 loss=5.638 span=1.961 mdlm=3.672 mtr=0.04025 align=0.01902 acc_span=0.4321 acc_mdlm=0.5555 grad=1.413 lr=0.0002998 tokens_per_s=9.398e+04 gpu_gib=26.39
+train 650 loss=5.614 span=1.958 mdlm=3.651 mtr=0.03947 align=0.01532 acc_span=0.4346 acc_mdlm=0.5557 grad=1.501 lr=0.0002996 tokens_per_s=9.401e+04 gpu_gib=26.39
+train 700 loss=5.577 span=1.943 mdlm=3.629 mtr=0.03831 align=0.01281 acc_span=0.4342 acc_mdlm=0.5565 grad=1.474 lr=0.0002992 tokens_per_s=9.393e+04 gpu_gib=26.39
+train 750 loss=5.569 span=1.947 mdlm=3.618 mtr=0.0334 align=0.01148 acc_span=0.4357 acc_mdlm=0.5568 grad=1.423 lr=0.0002988 tokens_per_s=9.377e+04 gpu_gib=26.39
+train 800 loss=5.55 span=1.936 mdlm=3.611 mtr=0.03194 align=0.009327 acc_span=0.4356 acc_mdlm=0.5572 grad=1.373 lr=0.0002982 tokens_per_s=9.391e+04 gpu_gib=26.42
+train 850 loss=5.482 span=1.92 mdlm=3.558 mtr=0.03397 align=0.01021 acc_span=0.4388 acc_mdlm=0.5579 grad=1.19 lr=0.0002976 tokens_per_s=9.386e+04 gpu_gib=26.42
+train 900 loss=5.52 span=1.922 mdlm=3.595 mtr=0.03057 align=0.009483 acc_span=0.4388 acc_mdlm=0.5581 grad=1.53 lr=0.0002969 tokens_per_s=9.408e+04 gpu_gib=26.42
+train 950 loss=5.495 span=1.927 mdlm=3.565 mtr=0.02848 align=0.008458 acc_span=0.4381 acc_mdlm=0.5594 grad=1.245 lr=0.000296 tokens_per_s=9.4e+04 gpu_gib=26.42
+train 1000 loss=5.488 span=1.922 mdlm=3.563 mtr=0.02739 align=0.008693 acc_span=0.4388 acc_mdlm=0.5596 grad=0.977 lr=0.0002951 tokens_per_s=9.396e+04 gpu_gib=26.42
+train 1050 loss=5.476 span=1.919 mdlm=3.554 mtr=0.02833 align=0.00792 acc_span=0.4395 acc_mdlm=0.559 grad=1.457 lr=0.0002941 tokens_per_s=9.264e+04 gpu_gib=26.42
+train 1100 loss=5.449 span=1.911 mdlm=3.535 mtr=0.02767 align=0.007525 acc_span=0.4418 acc_mdlm=0.5593 grad=1.66 lr=0.000293 tokens_per_s=9.394e+04 gpu_gib=26.42
+train 1150 loss=5.485 span=1.901 mdlm=3.581 mtr=0.02571 align=0.01066 acc_span=0.4428 acc_mdlm=0.5595 grad=1.466 lr=0.0002918 tokens_per_s=9.368e+04 gpu_gib=26.42
+train 1200 loss=5.446 span=1.902 mdlm=3.542 mtr=0.02521 align=0.006961 acc_span=0.4428 acc_mdlm=0.5595 grad=1.199 lr=0.0002905 tokens_per_s=9.401e+04 gpu_gib=26.42
+train 1250 loss=5.421 span=1.899 mdlm=3.518 mtr=0.02557 align=0.009512 acc_span=0.4426 acc_mdlm=0.5602 grad=1.198 lr=0.0002891 tokens_per_s=9.38e+04 gpu_gib=26.42
+train 1300 loss=5.435 span=1.897 mdlm=3.536 mtr=0.02442 align=0.01052 acc_span=0.4432 acc_mdlm=0.5599 grad=1.563 lr=0.0002876 tokens_per_s=9.35e+04 gpu_gib=26.42
+train 1350 loss=5.428 span=1.903 mdlm=3.522 mtr=0.02265 align=0.006821 acc_span=0.4418 acc_mdlm=0.5598 grad=1.403 lr=0.000286 tokens_per_s=9.363e+04 gpu_gib=26.42
+train 1400 loss=5.442 span=1.905 mdlm=3.534 mtr=0.02231 align=0.007095 acc_span=0.4406 acc_mdlm=0.5602 grad=1.413 lr=0.0002843 tokens_per_s=9.351e+04 gpu_gib=26.42
+train 1450 loss=5.434 span=1.903 mdlm=3.529 mtr=0.02283 align=0.006473 acc_span=0.4428 acc_mdlm=0.5602 grad=1.288 lr=0.0002826 tokens_per_s=9.353e+04 gpu_gib=26.42
+train 1500 loss=5.409 span=1.895 mdlm=3.511 mtr=0.0222 align=0.006899 acc_span=0.442 acc_mdlm=0.5592 grad=1.2 lr=0.0002807 tokens_per_s=9.362e+04 gpu_gib=26.42
+train 1550 loss=5.367 span=1.879 mdlm=3.486 mtr=0.02075 align=0.00897 acc_span=0.4469 acc_mdlm=0.5603 grad=1.301 lr=0.0002788 tokens_per_s=9.356e+04 gpu_gib=26.42
+train 1600 loss=5.388 span=1.89 mdlm=3.496 mtr=0.02238 align=0.006159 acc_span=0.4446 acc_mdlm=0.5601 grad=1.352 lr=0.0002768 tokens_per_s=9.334e+04 gpu_gib=26.42
+train 1650 loss=5.364 span=1.889 mdlm=3.472 mtr=0.02265 align=0.008092 acc_span=0.4446 acc_mdlm=0.5613 grad=1.38 lr=0.0002747 tokens_per_s=9.365e+04 gpu_gib=26.42
+train 1700 loss=5.368 span=1.879 mdlm=3.486 mtr=0.02126 align=0.007231 acc_span=0.4465 acc_mdlm=0.5604 grad=1.427 lr=0.0002725 tokens_per_s=9.371e+04 gpu_gib=26.42
+train 1750 loss=5.375 span=1.889 mdlm=3.484 mtr=0.01959 align=0.005335 acc_span=0.4439 acc_mdlm=0.5611 grad=1.414 lr=0.0002703 tokens_per_s=9.374e+04 gpu_gib=26.42
+train 1800 loss=5.366 span=1.888 mdlm=3.476 mtr=0.02043 align=0.00635 acc_span=0.4453 acc_mdlm=0.5612 grad=1.467 lr=0.0002679 tokens_per_s=9.372e+04 gpu_gib=26.42
+train 1850 loss=5.353 span=1.89 mdlm=3.461 mtr=0.0193 align=0.007035 acc_span=0.4448 acc_mdlm=0.5618 grad=1.095 lr=0.0002655 tokens_per_s=9.385e+04 gpu_gib=26.42
+train 1900 loss=5.374 span=1.89 mdlm=3.482 mtr=0.0208 align=0.005236 acc_span=0.4439 acc_mdlm=0.5618 grad=1.413 lr=0.0002631 tokens_per_s=9.375e+04 gpu_gib=26.42
+train 1950 loss=5.342 span=1.888 mdlm=3.452 mtr=0.01892 align=0.006157 acc_span=0.4457 acc_mdlm=0.5625 grad=1.521 lr=0.0002605 tokens_per_s=9.368e+04 gpu_gib=26.42
+train 2000 loss=5.328 span=1.871 mdlm=3.455 mtr=0.01915 align=0.006276 acc_span=0.4478 acc_mdlm=0.5617 grad=1.317 lr=0.0002579 tokens_per_s=9.335e+04 gpu_gib=26.42
+valid_natural 2000 loss=5.186 span=1.85 mdlm=3.335 mtr=0.009763 align=0.003127 acc_span=0.4427 acc_mdlm=0.5604
+valid_virtual 2000 loss=5.838 span=2.069 mdlm=3.76 mtr=0.03045 align=0.1156 acc_span=0.4644 acc_mdlm=0.57
+valid_real 2000 loss=6.553 span=2.346 mdlm=4.197 mtr=0.0418 align=0.1202 acc_span=0.4484 acc_mdlm=0.5413
+train 2050 loss=5.329 span=1.879 mdlm=3.448 mtr=0.0186 align=0.005655 acc_span=0.4468 acc_mdlm=0.5621 grad=1.015 lr=0.0002552 tokens_per_s=8.386e+04 gpu_gib=26.42
+train 2100 loss=5.319 span=1.874 mdlm=3.443 mtr=0.01911 align=0.005696 acc_span=0.4486 acc_mdlm=0.5632 grad=1.003 lr=0.0002524 tokens_per_s=9.403e+04 gpu_gib=26.42
+train 2150 loss=5.325 span=1.881 mdlm=3.442 mtr=0.01881 align=0.006321 acc_span=0.4461 acc_mdlm=0.5616 grad=1.106 lr=0.0002496 tokens_per_s=9.396e+04 gpu_gib=26.42
+train 2200 loss=5.323 span=1.882 mdlm=3.438 mtr=0.01927 align=0.006328 acc_span=0.4459 acc_mdlm=0.5623 grad=1.124 lr=0.0002467 tokens_per_s=9.409e+04 gpu_gib=26.42
+train 2250 loss=5.329 span=1.877 mdlm=3.449 mtr=0.01827 align=0.006707 acc_span=0.4469 acc_mdlm=0.5627 grad=1.223 lr=0.0002437 tokens_per_s=9.405e+04 gpu_gib=26.42
+train 2300 loss=5.3 span=1.868 mdlm=3.43 mtr=0.01764 align=0.005606 acc_span=0.4491 acc_mdlm=0.5628 grad=1.327 lr=0.0002407 tokens_per_s=9.376e+04 gpu_gib=26.42
+train 2350 loss=5.319 span=1.874 mdlm=3.443 mtr=0.01806 align=0.005693 acc_span=0.4481 acc_mdlm=0.5622 grad=1.334 lr=0.0002376 tokens_per_s=9.388e+04 gpu_gib=26.42
+train 2400 loss=5.329 span=1.875 mdlm=3.452 mtr=0.01894 align=0.005357 acc_span=0.4466 acc_mdlm=0.562 grad=1.116 lr=0.0002345 tokens_per_s=9.388e+04 gpu_gib=26.42
+train 2450 loss=5.305 span=1.873 mdlm=3.43 mtr=0.01708 align=0.005774 acc_span=0.4479 acc_mdlm=0.5635 grad=1.157 lr=0.0002313 tokens_per_s=9.402e+04 gpu_gib=26.42
+train 2500 loss=5.301 span=1.866 mdlm=3.433 mtr=0.01824 align=0.005558 acc_span=0.4478 acc_mdlm=0.562 grad=1.049 lr=0.000228 tokens_per_s=9.405e+04 gpu_gib=26.42
+train 2550 loss=5.305 span=1.867 mdlm=3.436 mtr=0.01784 align=0.01074 acc_span=0.4495 acc_mdlm=0.5634 grad=1.201 lr=0.0002247 tokens_per_s=9.401e+04 gpu_gib=26.42
+train 2600 loss=5.311 span=1.871 mdlm=3.438 mtr=0.01708 align=0.006444 acc_span=0.4486 acc_mdlm=0.5634 grad=1.207 lr=0.0002214 tokens_per_s=9.409e+04 gpu_gib=26.42
+train 2650 loss=5.317 span=1.867 mdlm=3.448 mtr=0.01696 align=0.006055 acc_span=0.4489 acc_mdlm=0.5637 grad=1.004 lr=0.000218 tokens_per_s=9.413e+04 gpu_gib=26.42
+train 2700 loss=5.266 span=1.868 mdlm=3.396 mtr=0.01684 align=0.004469 acc_span=0.4486 acc_mdlm=0.5639 grad=1.078 lr=0.0002146 tokens_per_s=9.411e+04 gpu_gib=26.42
+train 2750 loss=5.292 span=1.868 mdlm=3.422 mtr=0.01633 align=0.006021 acc_span=0.4494 acc_mdlm=0.5641 grad=1.133 lr=0.0002111 tokens_per_s=9.382e+04 gpu_gib=26.42
+train 2800 loss=5.3 span=1.862 mdlm=3.436 mtr=0.01663 align=0.005151 acc_span=0.4503 acc_mdlm=0.5623 grad=0.9747 lr=0.0002076 tokens_per_s=9.404e+04 gpu_gib=26.42
+train 2850 loss=5.273 span=1.861 mdlm=3.41 mtr=0.01584 align=0.005254 acc_span=0.45 acc_mdlm=0.5643 grad=1.129 lr=0.0002041 tokens_per_s=9.403e+04 gpu_gib=26.42
+train 2900 loss=5.282 span=1.86 mdlm=3.42 mtr=0.0161 align=0.004744 acc_span=0.4508 acc_mdlm=0.5633 grad=0.9519 lr=0.0002005 tokens_per_s=9.391e+04 gpu_gib=26.42
+train 2950 loss=5.267 span=1.866 mdlm=3.4 mtr=0.0163 align=0.005095 acc_span=0.4492 acc_mdlm=0.5632 grad=0.9715 lr=0.0001969 tokens_per_s=9.372e+04 gpu_gib=26.42
+train 3000 loss=5.241 span=1.859 mdlm=3.38 mtr=0.01611 align=0.005338 acc_span=0.4513 acc_mdlm=0.5649 grad=0.8848 lr=0.0001932 tokens_per_s=9.379e+04 gpu_gib=26.42
+train 3050 loss=5.269 span=1.855 mdlm=3.412 mtr=0.01659 align=0.006171 acc_span=0.4511 acc_mdlm=0.565 grad=0.8882 lr=0.0001896 tokens_per_s=7.309e+04 gpu_gib=26.42
+train 3100 loss=5.262 span=1.859 mdlm=3.401 mtr=0.01644 align=0.004047 acc_span=0.4507 acc_mdlm=0.5625 grad=0.9593 lr=0.0001859 tokens_per_s=9.392e+04 gpu_gib=26.42
+train 3150 loss=5.246 span=1.846 mdlm=3.398 mtr=0.01559 align=0.004686 acc_span=0.4539 acc_mdlm=0.5635 grad=1.366 lr=0.0001822 tokens_per_s=9.365e+04 gpu_gib=26.42
+train 3200 loss=5.272 span=1.849 mdlm=3.421 mtr=0.01499 align=0.004282 acc_span=0.4521 acc_mdlm=0.5636 grad=1.179 lr=0.0001785 tokens_per_s=9.352e+04 gpu_gib=26.42
+train 3250 loss=5.25 span=1.852 mdlm=3.396 mtr=0.01537 align=0.005992 acc_span=0.4531 acc_mdlm=0.5645 grad=1.106 lr=0.0001747 tokens_per_s=9.378e+04 gpu_gib=26.42
+train 3300 loss=5.234 span=1.856 mdlm=3.376 mtr=0.01564 align=0.004243 acc_span=0.4513 acc_mdlm=0.5657 grad=1.103 lr=0.000171 tokens_per_s=9.378e+04 gpu_gib=26.42
+train 3350 loss=5.263 span=1.848 mdlm=3.413 mtr=0.01494 align=0.004121 acc_span=0.4526 acc_mdlm=0.5637 grad=1.173 lr=0.0001672 tokens_per_s=9.374e+04 gpu_gib=26.42
+train 3400 loss=5.222 span=1.856 mdlm=3.364 mtr=0.01482 align=0.004938 acc_span=0.4515 acc_mdlm=0.5655 grad=1.031 lr=0.0001634 tokens_per_s=9.378e+04 gpu_gib=26.42
+train 3450 loss=5.25 span=1.854 mdlm=3.394 mtr=0.01497 align=0.004989 acc_span=0.4518 acc_mdlm=0.5648 grad=1.127 lr=0.0001597 tokens_per_s=9.373e+04 gpu_gib=26.42
+train 3500 loss=5.235 span=1.853 mdlm=3.38 mtr=0.01465 align=0.00441 acc_span=0.4533 acc_mdlm=0.5643 grad=0.904 lr=0.0001559 tokens_per_s=9.377e+04 gpu_gib=26.42
+train 3550 loss=5.238 span=1.849 mdlm=3.388 mtr=0.01452 align=0.003827 acc_span=0.4524 acc_mdlm=0.5644 grad=1.196 lr=0.0001521 tokens_per_s=9.382e+04 gpu_gib=26.42
+train 3600 loss=5.233 span=1.848 mdlm=3.383 mtr=0.0143 align=0.00437 acc_span=0.4521 acc_mdlm=0.5647 grad=1.089 lr=0.0001483 tokens_per_s=9.372e+04 gpu_gib=26.42
+train 3650 loss=5.233 span=1.848 mdlm=3.383 mtr=0.01426 align=0.004066 acc_span=0.4529 acc_mdlm=0.5651 grad=1.124 lr=0.0001445 tokens_per_s=9.338e+04 gpu_gib=26.42
+train 3700 loss=5.199 span=1.838 mdlm=3.359 mtr=0.01418 align=0.003934 acc_span=0.454 acc_mdlm=0.5646 grad=0.9925 lr=0.0001408 tokens_per_s=9.364e+04 gpu_gib=26.42
+train 3750 loss=5.246 span=1.854 mdlm=3.39 mtr=0.01387 align=0.003608 acc_span=0.4509 acc_mdlm=0.5647 grad=0.9798 lr=0.000137 tokens_per_s=9.36e+04 gpu_gib=26.42
+train 3800 loss=5.217 span=1.842 mdlm=3.373 mtr=0.01383 align=0.004484 acc_span=0.4545 acc_mdlm=0.5643 grad=1.337 lr=0.0001333 tokens_per_s=9.362e+04 gpu_gib=26.42
+train 3850 loss=5.243 span=1.842 mdlm=3.398 mtr=0.01348 align=0.003992 acc_span=0.4533 acc_mdlm=0.5648 grad=0.9682 lr=0.0001295 tokens_per_s=9.346e+04 gpu_gib=26.42
+train 3900 loss=5.221 span=1.841 mdlm=3.378 mtr=0.01393 align=0.004309 acc_span=0.4557 acc_mdlm=0.5648 grad=0.991 lr=0.0001258 tokens_per_s=9.355e+04 gpu_gib=26.42
+train 3950 loss=5.228 span=1.842 mdlm=3.384 mtr=0.01354 align=0.003891 acc_span=0.4541 acc_mdlm=0.565 grad=1.199 lr=0.0001221 tokens_per_s=9.365e+04 gpu_gib=26.42
+train 4000 loss=5.207 span=1.838 mdlm=3.367 mtr=0.01342 align=0.004703 acc_span=0.4558 acc_mdlm=0.5644 grad=1.419 lr=0.0001184 tokens_per_s=9.363e+04 gpu_gib=26.42
+valid_natural 4000 loss=5.151 span=1.833 mdlm=3.317 mtr=0.007735 align=0.001565 acc_span=0.4446 acc_mdlm=0.5616
+valid_virtual 4000 loss=5.588 span=1.974 mdlm=3.609 mtr=0.02318 align=0.07504 acc_span=0.4792 acc_mdlm=0.58
+valid_real 4000 loss=5.855 span=2.048 mdlm=3.8 mtr=0.03034 align=0.08381 acc_span=0.5019 acc_mdlm=0.57
+train 4050 loss=5.199 span=1.84 mdlm=3.358 mtr=0.0141 align=0.00411 acc_span=0.4542 acc_mdlm=0.5658 grad=1.101 lr=0.0001148 tokens_per_s=9.177e+04 gpu_gib=26.42
+train 4100 loss=5.222 span=1.837 mdlm=3.384 mtr=0.01321 align=0.003666 acc_span=0.4548 acc_mdlm=0.5646 grad=0.9399 lr=0.0001112 tokens_per_s=9.374e+04 gpu_gib=26.42
+train 4150 loss=5.206 span=1.838 mdlm=3.366 mtr=0.01373 align=0.003611 acc_span=0.4554 acc_mdlm=0.5643 grad=0.8946 lr=0.0001076 tokens_per_s=9.377e+04 gpu_gib=26.42
+train 4200 loss=5.198 span=1.842 mdlm=3.355 mtr=0.01323 align=0.003804 acc_span=0.4543 acc_mdlm=0.5658 grad=1.147 lr=0.000104 tokens_per_s=9.375e+04 gpu_gib=26.42
+train 4250 loss=5.184 span=1.835 mdlm=3.347 mtr=0.01299 align=0.005631 acc_span=0.4545 acc_mdlm=0.567 grad=0.9903 lr=0.0001005 tokens_per_s=9.376e+04 gpu_gib=26.42
+train 4300 loss=5.184 span=1.84 mdlm=3.342 mtr=0.01316 align=0.003884 acc_span=0.4539 acc_mdlm=0.5664 grad=0.9008 lr=9.701e-05 tokens_per_s=9.374e+04 gpu_gib=26.42
+train 4350 loss=5.196 span=1.844 mdlm=3.351 mtr=0.01304 align=0.003909 acc_span=0.4543 acc_mdlm=0.5665 grad=1.043 lr=9.357e-05 tokens_per_s=9.388e+04 gpu_gib=26.42
+train 4400 loss=5.177 span=1.834 mdlm=3.342 mtr=0.01305 align=0.003729 acc_span=0.4549 acc_mdlm=0.5648 grad=1.199 lr=9.016e-05 tokens_per_s=9.376e+04 gpu_gib=26.42
+train 4450 loss=5.184 span=1.84 mdlm=3.342 mtr=0.01289 align=0.003654 acc_span=0.4534 acc_mdlm=0.5672 grad=1.016 lr=8.68e-05 tokens_per_s=9.377e+04 gpu_gib=26.42
+train 4500 loss=5.161 span=1.827 mdlm=3.332 mtr=0.01299 align=0.004294 acc_span=0.4571 acc_mdlm=0.5666 grad=1.108 lr=8.349e-05 tokens_per_s=9.349e+04 gpu_gib=26.42
+train 4550 loss=5.168 span=1.835 mdlm=3.332 mtr=0.01272 align=0.003994 acc_span=0.4554 acc_mdlm=0.5673 grad=1.079 lr=8.022e-05 tokens_per_s=9.384e+04 gpu_gib=26.42
+train 4600 loss=5.174 span=1.835 mdlm=3.337 mtr=0.01261 align=0.003595 acc_span=0.4551 acc_mdlm=0.5652 grad=0.8749 lr=7.7e-05 tokens_per_s=9.377e+04 gpu_gib=26.42
+train 4650 loss=5.16 span=1.83 mdlm=3.328 mtr=0.01275 align=0.003494 acc_span=0.4566 acc_mdlm=0.566 grad=0.9089 lr=7.384e-05 tokens_per_s=9.379e+04 gpu_gib=26.42
+train 4700 loss=5.176 span=1.837 mdlm=3.338 mtr=0.01252 align=0.003324 acc_span=0.4548 acc_mdlm=0.5657 grad=0.8939 lr=7.073e-05 tokens_per_s=9.387e+04 gpu_gib=26.42
+train 4750 loss=5.184 span=1.837 mdlm=3.346 mtr=0.01257 align=0.003566 acc_span=0.4548 acc_mdlm=0.5663 grad=1.322 lr=6.769e-05 tokens_per_s=9.379e+04 gpu_gib=26.42
+train 4800 loss=5.192 span=1.835 mdlm=3.356 mtr=0.0126 align=0.003971 acc_span=0.4547 acc_mdlm=0.5661 grad=1.007 lr=6.47e-05 tokens_per_s=9.382e+04 gpu_gib=26.42
+train 4850 loss=5.173 span=1.831 mdlm=3.34 mtr=0.01231 align=0.003542 acc_span=0.4577 acc_mdlm=0.5654 grad=1.121 lr=6.177e-05 tokens_per_s=9.384e+04 gpu_gib=26.42
+train 4900 loss=5.179 span=1.823 mdlm=3.355 mtr=0.01216 align=0.00349 acc_span=0.4585 acc_mdlm=0.5653 grad=1.117 lr=5.89e-05 tokens_per_s=9.361e+04 gpu_gib=26.42
+train 4950 loss=5.161 span=1.827 mdlm=3.332 mtr=0.01239 align=0.003262 acc_span=0.4564 acc_mdlm=0.5664 grad=0.9094 lr=5.61e-05 tokens_per_s=9.397e+04 gpu_gib=26.42
+train 5000 loss=5.143 span=1.828 mdlm=3.313 mtr=0.01227 align=0.003329 acc_span=0.4575 acc_mdlm=0.5657 grad=0.9276 lr=5.337e-05 tokens_per_s=9.395e+04 gpu_gib=26.42
+train 5050 loss=5.143 span=1.823 mdlm=3.318 mtr=0.01216 align=0.003467 acc_span=0.457 acc_mdlm=0.5657 grad=1.33 lr=5.071e-05 tokens_per_s=9.244e+04 gpu_gib=26.42
+train 5100 loss=5.158 span=1.824 mdlm=3.332 mtr=0.0122 align=0.003548 acc_span=0.4584 acc_mdlm=0.5673 grad=1.099 lr=4.811e-05 tokens_per_s=9.368e+04 gpu_gib=26.42
+train 5150 loss=5.162 span=1.831 mdlm=3.329 mtr=0.01226 align=0.003179 acc_span=0.4558 acc_mdlm=0.5682 grad=1.128 lr=4.559e-05 tokens_per_s=9.385e+04 gpu_gib=26.42
+train 5200 loss=5.184 span=1.828 mdlm=3.354 mtr=0.01227 align=0.002893 acc_span=0.4568 acc_mdlm=0.5651 grad=1.125 lr=4.315e-05 tokens_per_s=9.376e+04 gpu_gib=26.42
+train 5250 loss=5.162 span=1.836 mdlm=3.325 mtr=0.01221 align=0.002996 acc_span=0.4557 acc_mdlm=0.5668 grad=1.05 lr=4.078e-05 tokens_per_s=9.382e+04 gpu_gib=26.42
+train 5300 loss=5.137 span=1.82 mdlm=3.316 mtr=0.01179 align=0.003639 acc_span=0.4575 acc_mdlm=0.5654 grad=1.025 lr=3.849e-05 tokens_per_s=9.347e+04 gpu_gib=26.42
+train 5350 loss=5.126 span=1.83 mdlm=3.295 mtr=0.0119 align=0.003683 acc_span=0.457 acc_mdlm=0.5673 grad=0.8873 lr=3.628e-05 tokens_per_s=9.394e+04 gpu_gib=26.42
+train 5400 loss=5.127 span=1.827 mdlm=3.299 mtr=0.01191 align=0.003317 acc_span=0.4562 acc_mdlm=0.5686 grad=1.096 lr=3.415e-05 tokens_per_s=9.382e+04 gpu_gib=26.42
+train 5450 loss=5.144 span=1.819 mdlm=3.323 mtr=0.01192 align=0.003538 acc_span=0.4589 acc_mdlm=0.566 grad=0.9839 lr=3.21e-05 tokens_per_s=9.385e+04 gpu_gib=26.42
+train 5500 loss=5.132 span=1.821 mdlm=3.309 mtr=0.01213 align=0.003861 acc_span=0.4589 acc_mdlm=0.5681 grad=0.9425 lr=3.013e-05 tokens_per_s=9.378e+04 gpu_gib=26.42
+train 5550 loss=5.142 span=1.829 mdlm=3.311 mtr=0.01186 align=0.003445 acc_span=0.4562 acc_mdlm=0.5668 grad=1.072 lr=2.825e-05 tokens_per_s=9.386e+04 gpu_gib=26.42
+train 5600 loss=5.137 span=1.836 mdlm=3.3 mtr=0.01173 align=0.003254 acc_span=0.4557 acc_mdlm=0.5675 grad=0.8793 lr=2.646e-05 tokens_per_s=9.38e+04 gpu_gib=26.42
+train 5650 loss=5.136 span=1.82 mdlm=3.314 mtr=0.01169 align=0.003775 acc_span=0.4592 acc_mdlm=0.5672 grad=0.9642 lr=2.475e-05 tokens_per_s=9.39e+04 gpu_gib=26.42
+train 5700 loss=5.165 span=1.828 mdlm=3.336 mtr=0.0119 align=0.003709 acc_span=0.456 acc_mdlm=0.5667 grad=1.192 lr=2.313e-05 tokens_per_s=9.394e+04 gpu_gib=26.42
+train 5750 loss=5.146 span=1.823 mdlm=3.322 mtr=0.01148 align=0.003748 acc_span=0.4586 acc_mdlm=0.5673 grad=0.9922 lr=2.161e-05 tokens_per_s=9.369e+04 gpu_gib=26.42
+train 5800 loss=5.14 span=1.83 mdlm=3.309 mtr=0.01177 align=0.003195 acc_span=0.4571 acc_mdlm=0.5686 grad=1.009 lr=2.017e-05 tokens_per_s=9.402e+04 gpu_gib=26.42
+train 5850 loss=5.13 span=1.823 mdlm=3.306 mtr=0.01177 align=0.003161 acc_span=0.4579 acc_mdlm=0.5665 grad=0.9766 lr=1.882e-05 tokens_per_s=9.401e+04 gpu_gib=26.42
+train 5900 loss=5.125 span=1.825 mdlm=3.298 mtr=0.01156 align=0.003053 acc_span=0.4572 acc_mdlm=0.5693 grad=0.9388 lr=1.757e-05 tokens_per_s=9.412e+04 gpu_gib=26.42
+train 5950 loss=5.139 span=1.825 mdlm=3.312 mtr=0.01158 align=0.003331 acc_span=0.4575 acc_mdlm=0.5675 grad=0.8806 lr=1.641e-05 tokens_per_s=9.396e+04 gpu_gib=26.42
+train 6000 loss=5.133 span=1.823 mdlm=3.308 mtr=0.01155 align=0.003287 acc_span=0.458 acc_mdlm=0.5665 grad=1.206 lr=1.535e-05 tokens_per_s=9.397e+04 gpu_gib=26.42
+valid_natural 6000 loss=5.133 span=1.824 mdlm=3.308 mtr=0.006887 align=0.00116 acc_span=0.4481 acc_mdlm=0.5628
+valid_virtual 6000 loss=5.455 span=1.925 mdlm=3.525 mtr=0.02037 align=0.05998 acc_span=0.4874 acc_mdlm=0.5849
+valid_real 6000 loss=5.479 span=1.898 mdlm=3.575 mtr=0.02572 align=0.0718 acc_span=0.5337 acc_mdlm=0.5854
+train 6050 loss=5.16 span=1.821 mdlm=3.337 mtr=0.01167 align=0.003373 acc_span=0.4582 acc_mdlm=0.567 grad=0.9854 lr=1.438e-05 tokens_per_s=9.243e+04 gpu_gib=26.42
+train 6100 loss=5.143 span=1.824 mdlm=3.318 mtr=0.01165 align=0.003197 acc_span=0.4578 acc_mdlm=0.5679 grad=0.9672 lr=1.35e-05 tokens_per_s=9.386e+04 gpu_gib=26.42
+train 6150 loss=5.149 span=1.825 mdlm=3.323 mtr=0.01169 align=0.003233 acc_span=0.4571 acc_mdlm=0.5681 grad=0.8654 lr=1.272e-05 tokens_per_s=9.384e+04 gpu_gib=26.42
+train 6200 loss=5.133 span=1.823 mdlm=3.309 mtr=0.01154 align=0.003378 acc_span=0.4577 acc_mdlm=0.567 grad=1.162 lr=1.204e-05 tokens_per_s=9.35e+04 gpu_gib=26.42
+train 6250 loss=5.131 span=1.822 mdlm=3.307 mtr=0.01156 align=0.003136 acc_span=0.4592 acc_mdlm=0.5675 grad=1.117 lr=1.146e-05 tokens_per_s=9.367e+04 gpu_gib=26.42
+train 6300 loss=5.135 span=1.816 mdlm=3.318 mtr=0.01159 align=0.003142 acc_span=0.4609 acc_mdlm=0.5677 grad=0.9958 lr=1.097e-05 tokens_per_s=9.364e+04 gpu_gib=26.42
+train 6350 loss=5.151 span=1.825 mdlm=3.325 mtr=0.01138 align=0.003219 acc_span=0.4567 acc_mdlm=0.566 grad=0.913 lr=1.058e-05 tokens_per_s=9.354e+04 gpu_gib=26.42
+train 6400 loss=5.127 span=1.818 mdlm=3.308 mtr=0.01155 align=0.003011 acc_span=0.4599 acc_mdlm=0.5678 grad=1.026 lr=1.029e-05 tokens_per_s=9.379e+04 gpu_gib=26.42
+train 6450 loss=5.149 span=1.822 mdlm=3.325 mtr=0.01156 align=0.003074 acc_span=0.4591 acc_mdlm=0.5664 grad=0.8756 lr=1.01e-05 tokens_per_s=9.338e+04 gpu_gib=26.42
+train 6500 loss=5.16 span=1.824 mdlm=3.334 mtr=0.0116 align=0.003397 acc_span=0.4579 acc_mdlm=0.5657 grad=0.7845 lr=1.001e-05 tokens_per_s=9.341e+04 gpu_gib=26.42
+valid_natural 6521 loss=5.131 span=1.824 mdlm=3.306 mtr=0.006901 align=0.001059 acc_span=0.4475 acc_mdlm=0.5627
+valid_virtual 6521 loss=5.444 span=1.922 mdlm=3.517 mtr=0.02013 align=0.05867 acc_span=0.4888 acc_mdlm=0.5854
+valid_real 6521 loss=5.461 span=1.892 mdlm=3.562 mtr=0.02537 align=0.07024 acc_span=0.5337 acc_mdlm=0.5868

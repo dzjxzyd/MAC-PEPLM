@@ -1,0 +1,2 @@
+stage1 step 35771 {'loss': 5.349, 'span': 1.915, 'mdlm': 3.429, 'acc_span': 0.42, 'acc_mdlm': 0.512} 13 s
+stage2a step 14000 {'loss': 5.356, 'span': 1.91, 'mdlm': 3.441, 'acc_span': 0.423, 'acc_mdlm': 0.512} 22 s
